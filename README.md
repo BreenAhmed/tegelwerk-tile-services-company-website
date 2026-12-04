@@ -1,210 +1,84 @@
-# Tegelzetter Bedrijf Hozan - Professional Tile Installation Website
+<div align="center">
 
-A modern, responsive website for Tegelzetter Bedrijf Hozan, a professional tile installation company specializing in ceramic tile installation services.
+# Tegelwerk — Tile Installation Company Website
 
-## 🎨 Design Features
+**Bilingual (English / Dutch) website and portfolio manager for Tegelzetter Bedrijf Hozan, a professional tile installation company.**
 
-- **Color Scheme**: Matches your company logo exactly
-  - **Primary Black**: `#000000` (background)
-  - **Bright Teal/Cyan**: `#00CED1` (accent color)
-  - **Dark Charcoal Grey**: `#2F2F2F` (secondary elements)
-  - **White**: `#FFFFFF` (text and highlights)
+[![Live site](https://img.shields.io/badge/live-tegelwerk.co-00CED1?style=flat-square)](https://tegelwerk.co)
+![PHP](https://img.shields.io/badge/PHP-7.4+-777BB4?style=flat-square&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-- **Logo Recreation**: CSS-based recreation of your geometric logo using clip-path and positioning
-- **Modern Typography**: Inter font family for clean, professional appearance
-- **Responsive Design**: Mobile-first approach with smooth animations
-
-## 🚀 Features
-
-### Navigation
-- **Fixed Navigation Bar** with backdrop blur effect
-- **Logo Display** with animated geometric shapes
-- **Smooth Scrolling** to all sections
-- **Mobile Hamburger Menu** for responsive navigation
-
-### Language Support
-- **Bilingual Support**: English and Dutch
-- **Language Toggle Button** in the navigation
-- **Dynamic Content Switching** for all text elements
-- **Proper HTML lang attributes** for SEO
-
-### Sections
-1. **Hero Section**
-   - Animated tile pattern background
-   - Call-to-action button
-   - Professional messaging
-
-2. **About Us**
-   - Company description
-   - Statistics showcase (500+ projects, 15+ years, 100% satisfaction)
-   - Professional image placeholder
-
-3. **Services**
-   - Residential tile installation
-   - Commercial projects
-   - Tile repair & maintenance
-   - Custom design services
-
-4. **Our Work**
-   - Portfolio showcase
-   - Project examples with descriptions
-   - Hover effects and animations
-
-5. **Contact**
-   - Contact information display
-   - Interactive contact form
-   - Form validation and notifications
-
-6. **Footer**
-   - Company logo and links
-   - Social media icons
-   - Copyright information
-
-## 🛠️ Technical Features
-
-- **CSS Grid & Flexbox** for modern layouts
-- **CSS Custom Properties** for consistent theming
-- **Intersection Observer API** for scroll animations
-- **Form Validation** with user feedback
-- **Notification System** for form submissions
-- **Parallax Effects** for enhanced user experience
-- **Mobile-First Responsive Design**
-
-## 📱 Responsive Design
-
-- **Desktop**: Full layout with side-by-side content
-- **Tablet**: Adjusted grid layouts and spacing
-- **Mobile**: Stacked layouts with hamburger navigation
-- **Touch-Friendly**: Optimized for mobile interactions
-
-## 🚀 Getting Started
-
-### Prerequisites
-- Modern web browser
-- Local web server (optional, for development)
-
-### Installation
-1. Download all files to your web server directory
-2. Ensure all files are in the same folder:
-   - `index.html`
-   - `styles.css`
-   - `script.js`
-   - `README.md`
-
-### Running the Website
-- **Local Development**: Open `index.html` in your browser
-- **Web Server**: Upload files to your hosting provider
-- **Live Preview**: Use a local development server for best experience
-
-## 🎯 Customization
-
-### Colors
-All colors are defined in CSS custom properties at the top of `styles.css`:
-```css
-:root {
-    --primary-black: #000000;
-    --primary-teal: #00CED1;
-    --primary-cyan: #00FFFF;
-    --dark-grey: #2F2F2F;
-    --charcoal: #36454F;
-}
-```
-
-### Content
-- **Text Content**: Update text in `index.html` using the `data-en` and `data-nl` attributes
-- **Images**: Replace placeholder divs with actual images
-- **Contact Information**: Update phone, email, and address in the contact section
-
-### Logo
-The logo is recreated using CSS. To modify:
-- Adjust sizes in `.logo-graphic` and `.logo-shape` classes
-- Modify colors using the CSS custom properties
-- Adjust positioning with the `top`, `left`, `right`, `bottom` properties
-
-## 📧 Contact Form
-
-The contact form includes:
-- **Form Validation**: Required fields and email format checking
-- **User Feedback**: Success/error notifications
-- **Responsive Design**: Works on all device sizes
-- **Accessibility**: Proper labels and form structure
-
-**Note**: The form currently shows a success message. To make it functional, you'll need to:
-1. Set up a backend server
-2. Configure form submission handling
-3. Add email sending functionality
-
-## 🌐 Browser Support
-
-- **Modern Browsers**: Chrome, Firefox, Safari, Edge (latest versions)
-- **Mobile Browsers**: iOS Safari, Chrome Mobile
-- **Fallbacks**: Graceful degradation for older browsers
-
-## 📱 Mobile Features
-
-- **Touch-Optimized**: Large touch targets and smooth scrolling
-- **Responsive Images**: Automatically scaled for different screen sizes
-- **Mobile Navigation**: Collapsible hamburger menu
-- **Performance**: Optimized animations and transitions
-
-## 🔧 Development
-
-### File Structure
-```
-tegelwerk/
-├── index.html          # Main HTML structure
-├── styles.css          # All styling and animations
-├── script.js           # JavaScript functionality
-└── README.md           # This documentation
-```
-
-### CSS Architecture
-- **CSS Custom Properties** for consistent theming
-- **BEM-like naming** for maintainable styles
-- **Mobile-first media queries**
-- **Modular section styling**
-
-### JavaScript Features
-- **ES6+ syntax** with modern browser support
-- **Event-driven architecture**
-- **Modular function organization**
-- **Performance optimizations**
-
-## 🚀 Deployment
-
-### Web Hosting
-1. Upload all files to your web server
-2. Ensure proper file permissions
-3. Test all functionality on the live site
-
-### Performance Optimization
-- **Minify CSS and JavaScript** for production
-- **Optimize images** for web use
-- **Enable gzip compression** on your server
-- **Use a CDN** for external resources
-
-## 📞 Support
-
-For technical support or customization requests:
-- Review the code comments for guidance
-- Check browser console for any errors
-- Ensure all files are properly uploaded
-- Verify file permissions on your server
-
-## 🔄 Updates and Maintenance
-
-### Regular Updates
-- **Content Updates**: Modify text in `index.html`
-- **Style Changes**: Update colors and layouts in `styles.css`
-- **Functionality**: Add new features in `script.js`
-
-### Version Control
-- Keep backups of your working files
-- Test changes on a staging environment
-- Document any custom modifications
+</div>
 
 ---
 
-**Built with ❤️ for Tegelzetter Bedrijf Hozan**
+## Overview
 
-This website showcases your professional tile installation services with a modern, responsive design that perfectly matches your company branding.
+A fast, mobile-first marketing site that presents the company's services and completed projects, collects quote requests, and lets the owner update the project gallery from a simple admin panel — no developer needed.
+
+## Features
+
+**Public website**
+- Home, About, Services, Our Work and Contact pages
+- English ⇄ Dutch language toggle
+- Project gallery with hover effects and smooth scroll animations
+- Contact / quote request form with validation and email delivery
+- Responsive layout with mobile navigation
+
+**Admin panel** (`/admin`)
+- Secure login
+- Add, edit and delete portfolio pictures
+- Manage admin users
+
+## Tech stack
+
+| Layer | Technology |
+|-------|------------|
+| Backend | PHP (PDO) |
+| Database | MySQL / MariaDB |
+| Frontend | HTML5, CSS3, vanilla JavaScript |
+| Hosting | Apache shared hosting (Hostinger) |
+
+## Getting started
+
+```bash
+git clone https://github.com/BreenAhmed/tegelwerk-tile-services-company-website.git
+cd tegelwerk-tile-services-company-website
+```
+
+1. Create a MySQL database and import the structure:
+   ```bash
+   mysql -u USER -p DATABASE < database/schema.sql
+   ```
+2. Create your local credentials file (it is git-ignored):
+   ```bash
+   cp config/secrets.example.php config/secrets.php
+   ```
+   Fill in `DB_HOST`, `DB_NAME`, `DB_USER` and `DB_PASS`.
+3. Set the contact email in `config/email-config.php`.
+4. Serve the folder with Apache + PHP (XAMPP / MAMP locally) and open the site.
+
+More detail: [Admin guide](docs/ADMIN_README.md) · [Contact form setup](docs/CONTACT_FORM_SETUP.md)
+
+## Project structure
+
+```
+├── admin/            Admin panel (login, gallery, users)
+├── config/           Database + email configuration
+├── database/         schema.sql
+├── uploads/          Gallery images uploaded from the admin
+├── index.php         Home
+├── about.php · services.php · work.php · contact.php
+├── styles.css · script.js
+```
+
+## Security
+
+Credentials are never committed — they live in `config/secrets.php` (or environment variables).
+
+---
+
+<div align="center">
+Built by <a href="https://github.com/BreenAhmed">Breen</a> · <a href="https://www.brezzo.co">Brezzo</a>
+</div>
